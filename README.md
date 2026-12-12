@@ -40,7 +40,7 @@ An AI organizer for students: type or say anything, and it files it into your ca
 - **Auto-defense:** attackers are blocked at the edge and checked against AbuseIPDB and GreyNoise threat intelligence, and confirmed attacks are **reported to AbuseIPDB** (20+ so far)
 - **Detection:** real-time attack alerts to my phone, a 30-day security event log, and a tamper-evident audit log
 
-📄 **[Read the security write-up and the 19-layer walkthrough deck →](https://github.com/FluffyShark1/jotsort-security)**
+📄 **[Read the security write-up and the 19-layer walkthrough deck →](https://github.com/ironfin-dev/jotsort-security)**
 
 `Cloudflare Workers` `D1` `Claude API` `Web Push` `JavaScript`
 
@@ -83,10 +83,10 @@ An educational capture-the-flag competition I built from scratch and run on Clou
 Also: Drizzle ORM · Zod · shadcn/ui and Radix · WebLLM (AI that runs in the browser) · Claude API
 
 ## 📊 My GitHub Stats
-<a href="https://github.com/FluffyShark1">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FluffyShark1&theme=github_dark" alt="GitHub profile details" />
+<a href="https://github.com/ironfin-dev">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ironfin-dev&theme=github_dark" alt="GitHub profile details" />
 </a>
-<a href="https://github.com/FluffyShark1">
+<a href="https://github.com/ironfin-dev">
   <img src="./languages.svg" height="220" alt="Top languages across 7 projects: HTML 39.5%, JavaScript 30.6%, TypeScript 27.2%, Shell 1.7%, CSS 0.9%, Python under 0.1%. Also Java and R." />
 </a>
 
